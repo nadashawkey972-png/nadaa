@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="Ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>عجائب الطيور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header class="main-header">
+    <div class="header-container">
+        <nav class="nav-links">
+        <a href="">الرئيسيه</a>
+        <a href="">الثديات</a>
+        <a href="active">الطيور</a>
+        <a href="">اعماق البحار</a>
+        <a href="">المهدده بالانقراض</a>
+        <a href="">المعرض</a>
+        <a href="">المدونة</a>
+        <a href="">اتصل بنا</a>
+        </nav>        
+
+          <!-- <div class="logo-text">عجائب عالم الطيور </div> 
+            <label class="switch"
+            <input type="checkbox" id="dark-mode-toggle">
+            <span class="slider round"></span>
+        </label> -->
+        </div>
+</header>
+</div>
+    <section class="hero-section">    
+    <h1>عجائب الطيور</h1>
+    <p>متع نظرك بأجمل الطيور واغربها في عالمنا المذهل</p>
+    </section>
+    <section id="birds-grid" class="bird-cards-container">
+    </section>
+    </div>
+        </div>
+    </div>
+    <section class="bird-category">
+        <h2 class="category-title">الجوارح</h2>
+        <div class="sounds-grid" id="raptors-grid"></div>
+    </section>
+    <section class="bird-category">
+        <h2 class="category-title">طيور مغرده</h2>
+        <div class="sounds-grid" id="sounds-grid"></div>
+        </section>
+    <section class="bird-category">
+        <h2 class="category-title">طيور مائيه</h2>
+        <div class="sounds-grid" id="waterbirds-grid"></div>
+        </section>
+    </section>
+        <div class="info-section">
+    <div class="info-content">
+        <div class="map-image">
+            <img src="world.jpeg" alt="migration map" class="mig-map">
+        </div>
+            <div class="info-text">
+            <h3>مقالات عن هجرة الطيور</h3>
+            <p>هِجْرَة الطّيُور هي حركةٌ موسميةٌ مُنتظمة، عادةً ما تكون باتجاه الشمال والجنوب على طول مسار الطائِر، وتكون بين مناطق التكاثر ومناطق التشتية (إمضاء الشتاء). تُهاجر أنواعٌ عديدة من الطيور، وذلك على الرغم من أنَّ هجرة الحيوانات عمومًا تنطوي على مخاطر عاليةٍ من الافتراس والوفاة، خصوصًا الناجمة عن الصيد البشري لها والذي يرتبطُ بالحاجة الأساسية لتوفير الطعام. تحدث هجرة الطيور غالبًا في نصف الأرض الشمالي، حيثُ تُجبر الطُيور على سلك مساراتٍ مُحددة بحواجز طبيعية مثل البحر الأبيض المتوسط أو البحر الكاريبي.
+ </p>
+            </div>
+    </div>
+        </div>
+        <div class="sounds-conainer">
+            <h2 class="section-title">اغرب اصوات الطيور</h2>
+            <div class="sounds-grid">
+                <div class="sound-item">                    
+                <audio id="Crow-audio" src="Crow.mp3"></audio>                
+                <div class="sound-info">
+                    <span>Crow</span>
+                    <p> صوت الغراب</p>
+                </div>
+                <button class="circle-btn" onclick="let a=document.getElementById('Crow-audio');a.paused ? a.play(): a.pause()">&#9654/||</button>
+                </div>
+                <div class="sound-item">                    
+                <audio id="lyre-audio" src="sound3.mp3"></audio>                
+                <div class="sound-info">
+                    <span>lyrebird</span>
+                    <p>طائر القيثارة</p>
+                </div>
+                <button class="circle-btn" onclick="let a=document.getElementById('lyre-audio');a.paused ? a.play(): a.pause()">&#9654/||</button>
+                </div>
+                <div class="sound-item">                    
+                <audio id="kooka-audio" src="sound2.mp3"></audio>                
+                <div class="sound-info">
+                    <span>kookaburra</span>
+                    <p>ضحكة الكوكابورا</p>
+                </div>
+                <button class="circle-btn" onclick="let a=document.getElementById('kooka-audio');a.paused ? a.play(): a.pause()">&#9654/||</button>
+                </div>
+            </div>
+            </div>  <script src="main.js"></script>
+</body>
+</html>
